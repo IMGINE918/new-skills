@@ -28,6 +28,72 @@
         "SKILL.md": "sha256:b2a1dea7593954d9c46284f54edd9654b7ef443fce4fe67c7a76f3b3a1a2faf3"
       }
     },
+    "audit-website": {
+      "source": "github.com/squirrelscan/skills/audit-website",
+      "type": "github-subdir",
+      "installed_at": "2026-04-27T12:34:21.6959037+08:00",
+      "repo_url": "https://github.com/squirrelscan/skills.git",
+      "subdir": "audit-website",
+      "version": "91e0dfb",
+      "tree_hash": "ec491d7739b80f4c64126ae674384cbbcac953ae",
+      "file_hashes": {
+        "README.md": "sha256:9dbf3d537a6279f555e6bc8ae556ef3f501f25e8f775e5324f83d3000b967c6e",
+        "SKILL.md": "sha256:dab17f1a0f75e83669c614094906d971f27f9bb473689eaabaf91c85b265fc29",
+        "agents/openai.yaml": "sha256:5aac05c25949d5134ced2f83580bc155a9628a3ff2a28f388beb28b2fc4e3af4",
+        "assets/icon-large.png": "sha256:5a5ccd84f57b8a030caf51cc7e57b1b412996ad7db837303a2473f6e4313073c",
+        "assets/icon-small.svg": "sha256:4dd6993839c867cd9303fb1162d340e8deacc8dabd59f06fe045b32fb0c6a480",
+        "references/OUTPUT-FORMAT.md": "sha256:0944850ca22acc4ff0393f16c6bda5fa54d1c5ce22326d396265b938e92e67b7"
+      }
+    },
+    "context7": {
+      "source": "github.com/intellectronica/agent-skills/skills/context7",
+      "type": "github-subdir",
+      "installed_at": "2026-04-27T12:34:21.7860624+08:00",
+      "repo_url": "https://github.com/intellectronica/agent-skills.git",
+      "subdir": "skills/context7",
+      "version": "9b0e00a",
+      "tree_hash": "c7ab574e006997d98e8a2d8fb7a1db0d2477b180",
+      "file_hashes": {
+        "SKILL.md": "sha256:a1538a782647ebe352dbca18550b9734447219d5b64525475695422d1519e35e"
+      }
+    },
+    "frontend-design": {
+      "source": "github.com/anthropics/skills/frontend-design",
+      "type": "github-subdir",
+      "installed_at": "2026-04-27T12:32:05.4742537+08:00",
+      "repo_url": "https://github.com/anthropics/skills.git",
+      "subdir": "skills/frontend-design",
+      "version": "5128e18",
+      "tree_hash": "928950704df8a8b885c03de5da626331e6f29cf8",
+      "file_hashes": {
+        "LICENSE.txt": "sha256:eb3d7b5485466acbd81f2b496f595ab637d2792e268206b27d99e793bdb67549",
+        "SKILL.md": "sha256:70044bbc8e4c21d23b8c8b864956aa1515c1c6cb2f9df14148dbb8c4af6187e5"
+      }
+    },
+    "neon-postgres": {
+      "source": "github.com/neondatabase/agent-skills/neon-postgres",
+      "type": "github-subdir",
+      "installed_at": "2026-04-27T12:32:03.522524+08:00",
+      "repo_url": "https://github.com/neondatabase/agent-skills.git",
+      "subdir": "skills/neon-postgres",
+      "version": "38c7da8",
+      "tree_hash": "dffee0820d446d126a566af4ccd7c66bcc870d34",
+      "file_hashes": {
+        "SKILL.md": "sha256:15013e353f25a7cc854fc0a067a1c5332b47937f210e0b076fba09c6d5c733e4"
+      }
+    },
+    "next-cache-components": {
+      "source": "github.com/vercel-labs/next-skills/next-cache-components",
+      "type": "github-subdir",
+      "installed_at": "2026-04-27T12:32:03.7974546+08:00",
+      "repo_url": "https://github.com/vercel-labs/next-skills.git",
+      "subdir": "skills/next-cache-components",
+      "version": "038954e",
+      "tree_hash": "a6f29564b9228af553737bd437c7016fc3dc44e0",
+      "file_hashes": {
+        "SKILL.md": "sha256:766c6f603dc9240d8a65519512caeacbc85ea7db23a0ba67c86b1cfb79e597d1"
+      }
+    },
     "skillshare": {
       "source": "github.com/runkids/skillshare/skills/skillshare",
       "type": "github-subdir",
@@ -71,6 +137,22 @@
         "test-pressure-1.md": "sha256:0b6a915db0054577819834c79be9eb614e97bddba10d73768e1fbe91cfed048a",
         "test-pressure-2.md": "sha256:b2030aeffba07050e8ad573ddf87486457c4a016a786bb326235bebd856f2016",
         "test-pressure-3.md": "sha256:96b50a52e2c7989c9cf20fb752c47c1e9a3a70dc362f8f7989f8f5b64dac7708"
+      }
+    },
+    "web-artifacts-builder": {
+      "source": "github.com/anthropics/skills/web-artifacts-builder",
+      "type": "github-subdir",
+      "installed_at": "2026-04-27T12:32:07.533031+08:00",
+      "repo_url": "https://github.com/anthropics/skills.git",
+      "subdir": "skills/web-artifacts-builder",
+      "version": "5128e18",
+      "tree_hash": "821b94f16c123d5f12e4e72eda9f7a162e2698f6",
+      "file_hashes": {
+        "LICENSE.txt": "sha256:52b223c318576d65c32f70cb745f31352730e9f4c2c2c2570a66ce700f4f5a64",
+        "SKILL.md": "sha256:fed403699c30a8dfc91b43bc82e76c06a0e935e86395cab943644767878a48d4",
+        "scripts/bundle-artifact.sh": "sha256:8415e4453b50f38e899f9e513d7ea477b6a9f13d7404ab30a5b967d0cbcdc8ea",
+        "scripts/init-artifact.sh": "sha256:33c69d29a9d0cce95df7c1fa2e39e556b3c0c5c984c3a408894031456f842977",
+        "scripts/shadcn-components.tar.gz": "sha256:1296f069e825de7933de7e8ac63672495cacce3f88f2dc45554dbcddbcbca60f"
       }
     }
   }
