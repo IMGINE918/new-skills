@@ -152,6 +152,18 @@
         "canvas-fonts/YoungSerif-Regular.ttf": "sha256:f8dc08f77abad753a00670af70756a8ace938e5c3f0b770f4f4c2071c4bd8fc6"
       }
     },
+    "codebase-migrate": {
+      "source": "github.com/ComposioHQ/awesome-codex-skills/codebase-migrate",
+      "type": "github-subdir",
+      "installed_at": "2026-04-27T16:16:48.3531529+08:00",
+      "repo_url": "https://github.com/ComposioHQ/awesome-codex-skills.git",
+      "subdir": "codebase-migrate",
+      "version": "7ad4963",
+      "tree_hash": "69aee62964cb4167634e937bdd8339797d509949",
+      "file_hashes": {
+        "SKILL.md": "sha256:b8ede7a724beffb35e227367a8d662ab093d0608e58c10f4b7d943ff20de28c0"
+      }
+    },
     "context7": {
       "source": "github.com/intellectronica/agent-skills/skills/context7",
       "type": "github-subdir",
@@ -162,6 +174,19 @@
       "tree_hash": "c7ab574e006997d98e8a2d8fb7a1db0d2477b180",
       "file_hashes": {
         "SKILL.md": "sha256:a1538a782647ebe352dbca18550b9734447219d5b64525475695422d1519e35e"
+      }
+    },
+    "create-plan": {
+      "source": "github.com/ComposioHQ/awesome-codex-skills/create-plan",
+      "type": "github-subdir",
+      "installed_at": "2026-04-27T16:16:46.8665541+08:00",
+      "repo_url": "https://github.com/ComposioHQ/awesome-codex-skills.git",
+      "subdir": "create-plan",
+      "version": "7ad4963",
+      "tree_hash": "d98f184f074d3f21b5d0d6d8aaccebad99a45ead",
+      "file_hashes": {
+        "LICENSE.txt": "sha256:3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+        "SKILL.md": "sha256:f4176f989e3314e8ec1d174a1ba2bda0df541a462ec9a480e4cafbef1841d635"
       }
     },
     "doc-coauthoring": {
@@ -215,6 +240,31 @@
         "SKILL.md": "sha256:70044bbc8e4c21d23b8c8b864956aa1515c1c6cb2f9df14148dbb8c4af6187e5"
       }
     },
+    "gh-fix-ci": {
+      "source": "github.com/ComposioHQ/awesome-codex-skills/gh-fix-ci",
+      "type": "github-subdir",
+      "installed_at": "2026-04-27T16:16:47.9224875+08:00",
+      "repo_url": "https://github.com/ComposioHQ/awesome-codex-skills.git",
+      "subdir": "gh-fix-ci",
+      "version": "7ad4963",
+      "tree_hash": "4e3fed416afc7e0b9b1487e323f3ef59be98a025",
+      "file_hashes": {
+        "LICENSE.txt": "sha256:49bbe9114e49214df2ccc324cb3ac8d1d1aa1c3a0947f94c286765e86647b32e",
+        "SKILL.md": "sha256:1d969d6589febe2ae6ca32042e9bfec6570b052d07aaebe34885b4c9d2dab11c",
+        "scripts/inspect_pr_checks.py": "sha256:e53ddf5b109870d73bcd2acfab658eac73fe03a26e7ab891fd2567b2d07e46ba"
+      }
+    },
+    "meeting-notes-and-actions": {
+      "source": "github.com/ComposioHQ/awesome-codex-skills/meeting-notes-and-actions",
+      "type": "github-subdir",
+      "installed_at": "2026-04-27T16:17:09.0188542+08:00",
+      "repo_url": "https://github.com/ComposioHQ/awesome-codex-skills.git",
+      "subdir": "meeting-notes-and-actions",
+      "version": "7ad4963",
+      "file_hashes": {
+        "SKILL.md": "sha256:932eaf79198aba4322dca81bafe5fa0f1d00668b9b8b3f06918397b4a2d03f69"
+      }
+    },
     "neon-postgres": {
       "source": "github.com/neondatabase/agent-skills/neon-postgres",
       "type": "github-subdir",
@@ -237,6 +287,18 @@
       "tree_hash": "a6f29564b9228af553737bd437c7016fc3dc44e0",
       "file_hashes": {
         "SKILL.md": "sha256:766c6f603dc9240d8a65519512caeacbc85ea7db23a0ba67c86b1cfb79e597d1"
+      }
+    },
+    "setup-pre-commit": {
+      "source": "github.com/mattpocock/skills/setup-pre-commit",
+      "type": "github-subdir",
+      "installed_at": "2026-04-27T16:13:33.4138587+08:00",
+      "repo_url": "https://github.com/mattpocock/skills.git",
+      "subdir": "setup-pre-commit",
+      "version": "90ea8ee",
+      "tree_hash": "5e6e9301b4826bd820401ea4114a797adb169f47",
+      "file_hashes": {
+        "SKILL.md": "sha256:b2380f2334a7b3cc14521070a41e14d0b5fdcbc1236f872c35f8543fa3e1421b"
       }
     },
     "skillshare": {
@@ -295,6 +357,30 @@
       "file_hashes": {
         "SKILL.md": "sha256:7dee67b4af6bdccc7a914ca34533184d64592d0f5b23aeae631538168db14994",
         "testing-anti-patterns.md": "sha256:bde453bc258f06543987477c837939afaa774ea2acbd9f308d702fc452bc4283"
+      }
+    },
+    "to-issues": {
+      "source": "github.com/mattpocock/skills/to-issues",
+      "type": "github-subdir",
+      "installed_at": "2026-04-27T16:13:33.7272171+08:00",
+      "repo_url": "https://github.com/mattpocock/skills.git",
+      "subdir": "to-issues",
+      "version": "90ea8ee",
+      "tree_hash": "5f1079ac639dbf09081653c265a132eb5ec4dc4d",
+      "file_hashes": {
+        "SKILL.md": "sha256:41855f1cd829ac8643329d7114b74cfeeb48bd74d83478f6d2781b21b0f36446"
+      }
+    },
+    "to-prd": {
+      "source": "github.com/mattpocock/skills/to-prd",
+      "type": "github-subdir",
+      "installed_at": "2026-04-27T16:13:33.1493831+08:00",
+      "repo_url": "https://github.com/mattpocock/skills.git",
+      "subdir": "to-prd",
+      "version": "90ea8ee",
+      "tree_hash": "e031bc9bba9b213f044ee59f3fd4ff2feeacbaf6",
+      "file_hashes": {
+        "SKILL.md": "sha256:c90673522a1bb681023c7352275a677479d44fcec810304fe5e86ede85b3e790"
       }
     },
     "web-artifacts-builder": {
