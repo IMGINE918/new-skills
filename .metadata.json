@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "entries": {
+    "accessibility-compliance": {
+      "source": "github.com/wshobson/agents/accessibility-compliance",
+      "type": "github-subdir",
+      "installed_at": "2026-04-27T12:20:42.8838301+08:00",
+      "repo_url": "https://github.com/wshobson/agents.git",
+      "subdir": "plugins/ui-design/skills/accessibility-compliance",
+      "version": "adde832",
+      "tree_hash": "dc4b7dd93f0cc63aeb0144b0270cb7a14ca50fd2",
+      "file_hashes": {
+        "SKILL.md": "sha256:c0709d0f54643a8ab39f12c3b407723aa962ace0ea98b0900b687ce6435da08c",
+        "references/aria-patterns.md": "sha256:8aae55fb9e724658a42785854b5a20f0d7369514798acda61171c345aae23c94",
+        "references/mobile-accessibility.md": "sha256:045b7a487fdb7a2fd117187a817bb0669aa39d9d9b8f3e1651be385e54e7c0c9",
+        "references/wcag-guidelines.md": "sha256:aa8b44e5c11b1be7c02241502398ff0b43fefe286bd88fe5060b878bc9086e23"
+      }
+    },
+    "agent-browser": {
+      "source": "github.com/vercel-labs/agent-browser/skills/agent-browser",
+      "type": "github-subdir",
+      "installed_at": "2026-04-27T12:20:34.6130803+08:00",
+      "repo_url": "https://github.com/vercel-labs/agent-browser.git",
+      "subdir": "skills/agent-browser",
+      "version": "57405f9",
+      "tree_hash": "121eecacd86c0aab06aef5cd4663e80c5397cd41",
+      "file_hashes": {
+        "SKILL.md": "sha256:b2a1dea7593954d9c46284f54edd9654b7ef443fce4fe67c7a76f3b3a1a2faf3"
+      }
+    },
+    "skillshare": {
+      "source": "github.com/runkids/skillshare/skills/skillshare",
+      "type": "github-subdir",
+      "installed_at": "2026-04-27T09:34:25.5832135+08:00",
+      "repo_url": "https://github.com/runkids/skillshare.git",
+      "subdir": "skills/skillshare",
+      "version": "0c2981d",
+      "file_hashes": {
+        "SKILL.md": "sha256:abe1875cd6cc73263828b2f523d18c44059d8e7f07a676320165654d59f035b4",
+        "references/TROUBLESHOOTING.md": "sha256:14855dbd2f20ad7042941959f257c79f768d103e89e55d74d8c3b3d38f9ff5ee",
+        "references/audit.md": "sha256:85a31c32f17f39ce2baa5189a8004c6adec506e5fcf7d20378caa103b015fd5d",
+        "references/backup.md": "sha256:96e2e8d5e2d7cfb8765c2eebb4e6d733b79258de8b3d974fca8972557f7326a6",
+        "references/extras.md": "sha256:27529c7fba6335efabb38a2a5dac1c0e4a0b79d16d0188d3f98dad2068ec4bdf",
+        "references/init.md": "sha256:41d99a2a49f576e1a2354312856ccf730f8d19d4c8d35c592585d40bc2d14d82",
+        "references/install.md": "sha256:2b444bfcd211fae59421631ecd49331b4de287c311354f8ed3ca19f204d223db",
+        "references/log.md": "sha256:406e85525f53f4deaa0f48bf8b3b53db3e032b99f5a0e926c84542d51b3a3625",
+        "references/status.md": "sha256:0143c8250ecbedfa14607b82cbfb23107294b6c1e053b5726629556b7a47412c",
+        "references/sync.md": "sha256:75577dce829fda6050b3b761915b70d9aef0d6bdb3c010d2fef7b7b22e226a8e",
+        "references/targets.md": "sha256:130b0b07b17a88d4bc09af0262a6b161421946f5442295dc5bc828f95226763e",
+        "references/trash.md": "sha256:fb94aa6b71d469fa8f6b5e728fcab531b6eb010a2092389b02eaaadf3ebc98cf",
+        "scripts/run.sh": "sha256:e434ebdb7d3ae0b37c00ddc36687bc975da9e766b8cb863f9aed9a624ebbdfa9"
+      }
+    },
+    "systematic-debugging": {
+      "source": "github.com/obra/superpowers/systematic-debugging",
+      "type": "github-subdir",
+      "installed_at": "2026-04-27T12:20:38.1649671+08:00",
+      "repo_url": "https://github.com/obra/superpowers.git",
+      "subdir": "skills/systematic-debugging",
+      "version": "6efe32c",
+      "tree_hash": "828c239ac986cc1fc7edd10292f66e4a3640e9c0",
+      "file_hashes": {
+        "CREATION-LOG.md": "sha256:b482ef9a918fbfc6c369729e8160633ddfa2332466dd362ee73f1527c239ef8b",
+        "SKILL.md": "sha256:4999cb851360485eca5074e727bbdd62ef20549c5d5b01216fcbf5831badb473",
+        "condition-based-waiting-example.ts": "sha256:40ae5ebe497fdf310200e43fe986552546d0a22837c0d39e855db1cfd33eb88e",
+        "condition-based-waiting.md": "sha256:e89fec8400d6cd50f43407cec9fab50976ba4d55d0ec2eb51c0bd68036b54c26",
+        "defense-in-depth.md": "sha256:1e175fb86fc357e58c6aebf5441e481e1b7868b4380c0456b63a17eefbd18ba7",
+        "find-polluter.sh": "sha256:6462747eae9b175ac145b78bcfaeab755654a75e32637f08eb633f065a9e1d7c",
+        "root-cause-tracing.md": "sha256:a81bee9448794d261b4aca8487c595d11ff4bd4e10a5f96bca1117dd32527050",
+        "test-academic.md": "sha256:fe2ba480d78ac0d686dc025f41c2a32a43d642bf533f91b0c6053a04d35d6486",
+        "test-pressure-1.md": "sha256:0b6a915db0054577819834c79be9eb614e97bddba10d73768e1fbe91cfed048a",
+        "test-pressure-2.md": "sha256:b2030aeffba07050e8ad573ddf87486457c4a016a786bb326235bebd856f2016",
+        "test-pressure-3.md": "sha256:96b50a52e2c7989c9cf20fb752c47c1e9a3a70dc362f8f7989f8f5b64dac7708"
+      }
+    }
+  }
+}
